@@ -1,1 +1,1 @@
-X5AV在线视频 最新地址：[http://www.x5av.pw/](http://www.x5av.pw/)
+X5AV在线视频 最新地址：[http://www.x5av2.xyz/](http://www.x5av2.xyz/)
