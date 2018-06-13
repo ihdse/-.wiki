@@ -1,1 +1,1 @@
-火鸟AV最新地址：[http://www.huoniaoav.xyz/](http://www.huoniaoav.xyz/)
+火鸟AV最新地址：[http://www.hnav01.xyz/](http://www.hnav01.xyz/)
